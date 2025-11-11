@@ -1,0 +1,15 @@
+---
+title: "mydemowebsite"
+---
+
+This is a Quarto website.
+
+See my [about page](about.qmd).
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+```{r}
+1 + 1
+```
+
+![](images/brain-tm.png)
